@@ -53,7 +53,7 @@ Yours can look like whatever you want (With whatever methods or objects you want
 After that, you're done. You can use your custom module like you would a stock module, like so:
 
 ```java
-    @DeclaredModule(module = RightClickItemModule.class)
+    @DeclaredModule(moduleClass = RightClickItemModule.class)
     public void onRightClickTest(RightClickItemModule.Data data){
         data.getPlayer().sendMessage("You smell!")
     }
