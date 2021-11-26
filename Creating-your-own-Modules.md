@@ -1,4 +1,4 @@
-# Making your own module
+# Making your own Module
 
 Frustrated at the fact that the stock API doesnt have a module that you want? Dont worry! You can just make your own.
 
