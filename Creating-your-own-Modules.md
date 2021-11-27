@@ -8,6 +8,14 @@ First, make the class that you want to make your custom module. Then make it ext
 public class RightClickItemModule extends ItemModule
 ```
 
+Remember that modules need blank constructors!
+
+```java
+    public RightClickItemModule(){
+
+    }
+```
+
 Modules are just listeners that are registered for you, you can write out all of your conditions for the module like you would a normal listener. 
 
 ```java
