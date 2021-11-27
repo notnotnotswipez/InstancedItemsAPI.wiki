@@ -17,7 +17,7 @@ Modules are just listeners that are registered for you, you can write out all of
             return;
         }
         if (isItem(event.getItem())){
-            getMethod().invoke(getMainItem().specificInstance, new Data(event.getPlayer(), event));
+            trigger(new Data(event.getPlayer(), event));
         }
     }
 ```
