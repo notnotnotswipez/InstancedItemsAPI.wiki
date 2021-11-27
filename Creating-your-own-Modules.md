@@ -22,7 +22,7 @@ Modules are just listeners that are registered for you, you can write out all of
     }
 ```
 
-The ItemModule class has a method called `isItem()`, which just checks if the passed in itemstack is the one that is the instanced item using the module. The line `getMethod().invoke(getMainItem().specificInstance, new Data(event.getPlayer(), event));` is where the actual module will trigger for the item. If you prefer, you can pass in whatever you'd like in the `invoke()` method, aslong as the first parameter is `getMainItem().specificInstance` and the method that annotated the module takes in the rest of the arguments.
+The ItemModule class has a method called `isItem()`, which just checks if the passed in itemstack is the one that is the instanced item using the module. The line `trigger(new Data(event.getPlayer(), event));` is where the actual module will trigger for the item. Make sure the arguments set for that method take in the modules sub class labeled Data.
 
 The Data object that was made is a subclass inside of the RightClickItemModule, it is what allows the annotated method that uses the module to get data from the module itself.
 
